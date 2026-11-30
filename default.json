@@ -62,7 +62,7 @@
         "https://data.forgejo.org/forgejo/download-artifact"
       ],
       "matchManagers": [
-        "ci"
+        "github-actions"
       ],
       "enabled": false
     }
